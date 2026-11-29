@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8" />
+		<title>Site Plan</title>
+		<link type="text/css" rel="stylesheet" href="site-plan.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>Sugar Rush Platformer Project Plan</h1>
+			<h2>Owen Jordan</h2>
+			<h2>WDD 131</h2>
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>To create an interactive platformer game, similar to Mario Bros, with obstacles, 
+				jumps, and challenges, with some twists like sugar that makes the player faster 
+				and stronger in a sugar rush, along with some different items like wings, and some
+				obstacles like spikes and a spike wall.
+			</p>
+
+			<h3>Audience</h3>
+			<p>My main audience for this project will be my professor and classmates along with 
+			anyone else who finds the project.
+			</p>
+
+			<h3>Dynamic elements</h3>
+			<p>The main dynamic elements will be the moving player, who moves with the keys that are 
+				pressed. The elements will also have to interact with one another, so the player knows if 
+				they're touching the ground, a wall, an item, obstacle, or something else. The game will also 
+				update the score, the player's speed during a sugar rush, and the screen when the player wins 
+				or loses.
+			</p>
+
+			<hr />
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<p style="font-size: 2rem; font-weight: bold; color: #A43312;">Sugar Rush</p>
+			<img src="images/sugarrush.jpeg" alt="Logo image" />
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+			Palette URL:
+			<a
+				href="https://coolors.co/396e94-e7c24f-a43312-381d2a-aabd8c"
+				target="_blank"
+				>https://coolors.co/396e94-e7c24f-a43312-381d2a-aabd8c</a
+			>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					<tr>
+						<td class="primary">[#00d9ff]</td>
+						<td class="secondary">[#544fe7]</td>
+						<td class="accent1">[#ff920c]</td>
+						<td class="accent2">[#ffffff]</td>
+					</tr>
+				</tbody>
+			</table>
+
+			<h3>Pseudocode for your project</h3>
+
+			<pre>
+Start the game and show the level
+Set the score to 0
+
+Repeat while the game is running:
+	Move the player left or right when the arrow keys are pressed
+	Make the player jump when the space bar is pressed
+	Check if the player is touching anything:
+		If it is the ground or a wall, stop the player
+		If it is sugar, speed up the player for a short time and add to the score
+		If it is wings, let the player fly for a short time
+		If it is a spike or the spike wall, show "Game Over"
+		If it is the goal, show "You Win"
+	Update the screen and the score
+
+When the restart button is clicked, start the game over
+			</pre>
+
+			<h3>Wireframes</h3>
+			<p>
+				I will create two wireframes for this project: a landing page with the game 
+				title and instructions, and a game page where the platformer is played.
+			</p>
+
+			<h3>Landing page</h3>
+			<p>
+				The landing page shows the Sugar Rush logo and title, a short explanation of 
+				the controls, and a "Start Game" button that takes the player to the game page.
+			</p>
+			<img src="images/wire1.jpeg" alt="home page wireframe" />
+
+			<h3>Game page</h3>
+			<p>
+				The game page shows the game in the center of the screen with the score above 
+				it and a restart button below it.
+			</p>
+			<img src="images/wire2.jpeg" alt="game page wireframe" />
+		</main>
+	</body>
+</html>
